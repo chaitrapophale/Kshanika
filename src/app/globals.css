@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #05070b;
+  --obsidian-elevated: #0b0f17;
+  --electric-blue: #38bdf8;
+  --electric-cobalt: #2563eb;
+  --titanium-silver: #cbd5e1;
+  --chrome-white: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--obsidian);
+  color: var(--chrome-white);
+}
+
+body {
+  background-color: var(--obsidian);
+  color: var(--chrome-white);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.titanium-text {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e2e8f0 48%,
+    #94a3b8 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.025);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.electric-glow {
+  box-shadow:
+    0 0 24px rgba(56, 189, 248, 0.22),
+    0 0 60px rgba(37, 99, 235, 0.14);
+}
+
+@keyframes subtle-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+.animate-ring-pulse {
+  animation: subtle-pulse 3.6s ease-in-out infinite;
+}
